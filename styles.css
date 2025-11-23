@@ -1,0 +1,44 @@
+body{
+    text-align: center;
+    background-color: rgb(9, 10, 30);
+}
+h3{
+    color: white;
+    height: 42px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.set{
+    display: flex;
+    background-color: #34344A;
+    padding: 20px;
+    margin: 20px 100px;
+    color: white;
+    justify-content: space-around;
+    border-radius: 20px;
+}
+
+.timer {
+    display: flex;
+    background-color: #34344A;
+    padding: 20px;
+    margin: 20px 100px;
+    color: white;
+    justify-content: space-around;
+    border-radius: 20px;
+    align-items: center;
+}
+
+.timer button {
+    border-radius: 10px;
+    width: 80px;
+    background-color: rgb(195, 0, 0);
+    border: none;
+    height: 30px;
+    cursor: pointer;
+}
+
+.time-display {
+    font-size: 22px;
+    font-weight: bold;
+}
